@@ -15,4 +15,7 @@ To configure the NVIDIA graphic card, we must install the [CUDA Toolkit 11.8](ht
 
 I selected the options `windows, x86_64, 11, exe (local)` to download the base installer `cuda_11.8.0_522.06_windows.exe` and run the installation by following the instructions displayed on the on-screen prompts. Depending on the computer configuration, the installation of the [Microsoft Visual Studio](https://visualstudio.microsoft.com/fr/downloads/) (Microsoft Visual C++ 14.0) is required. I copied the content of the toolkit `NVIDIA GPU Computing Toolkit\CUDA\v11.8` to the root of the Samsung disk E. 
 ### 6. NVIDIA CUDNN v9.2.0
+The NVIDIA CUDA® Deep Neural Network library (cuDNN) is a GPU-accelerated library of primitives for [deep neural networks](https://developer.nvidia.com/deep-learning). cuDNN provides highly tuned implementations for standard routines such as forward and backward convolution, attention, matmul, pooling, and normalization. 
+
+
 cuDNN is a zipped archive which can be downloaded in the PowerShell with the command `wget https://developer.download.nvidia.com/compute/cudnn/redist/cudnn/windows-x86_64/cudnn-windows-x86_64-9.2.0.82_cuda11-archive.zip`.
