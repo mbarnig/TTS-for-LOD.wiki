@@ -17,5 +17,6 @@ I selected the options `windows, x86_64, 11, exe (local)` to download the base i
 ### 6. NVIDIA CUDNN v9.2.0
 The NVIDIA CUDA® Deep Neural Network library (cuDNN) is a GPU-accelerated library of primitives for [deep neural networks](https://developer.nvidia.com/deep-learning). cuDNN provides highly tuned implementations for standard routines such as forward and backward convolution, attention, matmul, pooling, and normalization. 
 
+![cuDNN](https://github.com/mbarnig/TTS-for-LOD/blob/main/pictures/cudnn.png)
 
-cuDNN is a zipped archive which can be downloaded in the PowerShell with the command `wget https://developer.download.nvidia.com/compute/cudnn/redist/cudnn/windows-x86_64/cudnn-windows-x86_64-9.2.0.82_cuda11-archive.zip`.
+I selected the options `windows, x86_64, 11, exe (local)` to download the zipped archive in the PowerShell with the command `wget https://developer.download.nvidia.com/compute/cudnn/redist/cudnn/windows-x86_64/cudnn-windows-x86_64-9.2.0.82_cuda11-archive.zip`.
