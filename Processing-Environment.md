@@ -12,4 +12,5 @@ To configure the NVIDIA graphic card, we must install the [CUDA Toolkit 11.8](ht
 
 ![cuda-toolkit](https://github.com/mbarnig/TTS-for-LOD/blob/main/pictures/cuda-toolkit.png)    
 
-I selected the options `windows, x86_64, 11, exe (local)` to download the base installer `cuda_11.8.0_522.06_windows.exe` and run the installation by following the instructions displayed on the on-screen prompts. 
+I selected the options `windows, x86_64, 11, exe (local)` to download the base installer `cuda_11.8.0_522.06_windows.exe` and run the installation by following the instructions displayed on the on-screen prompts. Depending on the computer configuration, the installation of the [Microsoft Visual Studio](https://visualstudio.microsoft.com/fr/downloads/) (Microsoft Visual C++ 14.0) is required. I copied the content of the toolkit `NVIDIA GPU Computing Toolkit\CUDA\v11.8` to the root of the Samsung disk E. 
+### 6. NVIDIA CUDNN v9.0.0
