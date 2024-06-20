@@ -23,6 +23,6 @@ I selected the options `windows, x86_64, Tarball, 11` to download the zipped arc
 ### 7. System Variables 
 
 ### 8. Git
-To install the Coqui-TTS tools we need [Git for Windows](https://git-scm.com/download/win). I installed the portable 64 bit version.
-### 9. Coqui-TTS
-The next Wiki-Page [
+To install the Coqui-TTS Tools we need [Git for Windows](https://git-scm.com/download/win). I installed the portable 64 bit version.
+### 9. Coqui-TTS-Tools
+The next Wiki-Page [Coqui-TTS-Tools](https://github.com/mbarnig/TTS-for-LOD/wiki/Coqui%E2%80%90TTS-Tools) explains how to install the Coqui-TTS scripts.
