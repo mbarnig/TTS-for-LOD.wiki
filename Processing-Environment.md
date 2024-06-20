@@ -8,5 +8,8 @@ The second step was to install [Python 3.11.0](https://www.python.org/downloads/
 The [venv module](https://docs.python.org/3/library/venv.html) supports creating lightweight “virtual environments”, each with their own independent set of Python packages installed in their [site](https://docs.python.org/3/library/site.html#module-site) directories. A virtual environment is created in the Windows Terminal (Powershell) with the command `python -m venv /path/to/new/virtual/environment`.     
 In my case the command is `python -m venv E:/TTS-fo-LOD`.
 ### 5. NVIDIA CUDA Toolkit 11.8
-To configure the NVIDIA graphic card, we must install the [CUDA Toolkit 11.8](https://developer.nvidia.com/cuda-11-8-0-download-archive). 
-![cuda-toolkit](https://github.com/mbarnig/TTS-for-LOD/blob/main/pictures/cuda-toolkit.png)
+To configure the NVIDIA graphic card, we must install the [CUDA Toolkit 11.8](https://developer.nvidia.com/cuda-11-8-0-download-archive).     
+
+![cuda-toolkit](https://github.com/mbarnig/TTS-for-LOD/blob/main/pictures/cuda-toolkit.png)    
+
+I selected the options `windows, x86_64, 11, exe (local)` to download the base installer `cuda_11.8.0_522.06_windows.exe` and run the installation by following the instructions displayed on the on-screen prompts. 
