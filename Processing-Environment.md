@@ -19,7 +19,7 @@ The NVIDIA CUDA® Deep Neural Network library (cuDNN) is a GPU-accelerated libra
 
 ![cuDNN](https://github.com/mbarnig/TTS-for-LOD/blob/main/pictures/cudnn.png)
 
-I selected the options `windows, x86_64, Tarball, 11` to download the zipped archive at `https://developer.download.nvidia.com/compute/cudnn/redist/cudnn/windows-x86_64/cudnn-windows-x86_64-9.2.0.82_cuda11-archive.zip`.
+I selected the options `windows, x86_64, Tarball, 11` to download the zipped archive at `https://developer.download.nvidia.com/compute/cudnn/redist/cudnn/windows-x86_64/cudnn-windows-x86_64-9.2.0.82_cuda11-archive.zip`. The three extracted folders `bin, include and lib/x64` are copied inside the folder `E:\NVIDIA GPU Computing Toolkit\CUDA\v11.8`.
 ### 7. System Variables 
 We must define two new system variables : CUDA_PATH and CUDNN. The values are as follows :     
 ```
