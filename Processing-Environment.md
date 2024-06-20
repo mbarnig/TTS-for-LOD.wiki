@@ -9,3 +9,4 @@ The [venv module](https://docs.python.org/3/library/venv.html) supports creating
 In my case the command is `python -m venv E:/TTS-fo-LOD`.
 ### 5. NVIDIA CUDA Toolkit 11.8
 To configure the NVIDIA graphic card, we must install the [CUDA Toolkit 11.8](https://developer.nvidia.com/cuda-11-8-0-download-archive). 
+![cuda-toolkit](https://github.com/mbarnig/TTS-for-LOD/blob/main/pictures/cuda-toolkit.png)
