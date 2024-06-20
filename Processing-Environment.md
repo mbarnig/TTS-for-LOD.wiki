@@ -21,8 +21,15 @@ The NVIDIA CUDA® Deep Neural Network library (cuDNN) is a GPU-accelerated libra
 
 I selected the options `windows, x86_64, Tarball, 11` to download the zipped archive in the PowerShell with the command `wget https://developer.download.nvidia.com/compute/cudnn/redist/cudnn/windows-x86_64/cudnn-windows-x86_64-9.2.0.82_cuda11-archive.zip`.
 ### 7. System Variables 
-
+We must define two new system variables : CUDA_PATH and CUDNN. The values are as follows :     
+```
+CUDA_PATH : E:\NVIDIA GPU Computing Toolkit\CUDA\v11.8
+CUDNN : E:\NVIDIA GPU Computing Toolkit\CUDA\v11.8
+CUDNN : E:\NVIDIA GPU Computing Toolkit\CUDA\v11.8\bin
+CUDNN : E:\NVIDIA GPU Computing Toolkit\CUDA\v11.8\include
+CUDNN : E:\NVIDIA GPU Computing Toolkit\CUDA\v11.8\lib\x64
+```
 ### 8. Git
-To install the Coqui-TTS Tools we need [Git for Windows](https://git-scm.com/download/win). I installed the portable 64 bit version.
+To install the Coqui-TTS Tools we need [Git for Windows](https://git-scm.com/download/win). I installed the portable 64 bit version on the Samsung disk E.
 ### 9. Coqui-TTS-Tools
 The next Wiki-Page [Coqui-TTS-Tools](https://github.com/mbarnig/TTS-for-LOD/wiki/Coqui%E2%80%90TTS-Tools) explains how to install the Coqui-TTS scripts.
