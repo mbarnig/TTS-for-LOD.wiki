@@ -24,3 +24,5 @@ I selected the options `windows, x86_64, Tarball, 11` to download the zipped arc
 
 ### 8. Git
 To install the Coqui-TTS tools we need [Git for Windows](https://git-scm.com/download/win). I installed the portable 64 bit version.
+### 9. Coqui-TTS
+The next Wiki-Page [
