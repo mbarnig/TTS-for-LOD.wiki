@@ -3,7 +3,11 @@ Coqui TTS was a continuation of Mozilla's TTS : some time ago Mozilla stopped wo
 To prevent the disappearance of the Coqui-TTS repository on Github, I forked the most recent version into my [own Github account](https://github.com/mbarnig/Coqui-TTS).
 ### 2. Modifications
 I did some small modifications in the forked repository. First I added a small Python script `test-cuda.py` with the following content :    
-```
+```python
+import torch 
+x = torch.rand(5, 3) 
+print(x) 
+print(torch.cuda.is_available()) 
 ```
 Next I added the following lines in the script ` ` to handle the 
 
