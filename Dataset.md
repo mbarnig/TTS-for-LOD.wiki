@@ -99,5 +99,7 @@ Pay attention that the text is encoded in UTF-8 format.
 ### 3. Dataset Conversion
 There exist several ways to change the sampling rate of the audio files. In the past I used a Python script on my Linux-Ubuntu desktop to execute the conversion process. This time on Windows 11 it's easier to use a standard Windows tool, for example the [free audio converter fr:ac](https://www.freac.org/).
 
+![fre:ac](https://github.com/mbarnig/TTS-for-LOD/blob/main/pictures/fre-ac.png)
+
 The conversion process takes a while. I zipped the resulting resamples audio files in an archive wavs.zip and uploaded the data into the dataset folder in the present Github repository.
 
