@@ -83,6 +83,7 @@ Du muss de Fanger weisen, wann   s de eppes wëlls soen! | M | 1ef579ad0f3f86cba
 </body>
 
 </html>
-
+The third column (ID) contains the name of the related audio file.
+### Required  dataset structure
 
 
