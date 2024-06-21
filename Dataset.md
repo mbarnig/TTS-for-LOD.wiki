@@ -87,4 +87,12 @@ Du muss de Fanger weisen, wann   s de eppes wëlls soen! | M | 1ef579ad0f3f86cba
 The third column (ID) contains the name of the related audio file.
 ### 2. Required  Dataset Structure
 To avoid memory overflows, the audio files must be sampled with maximal 22.05 KHz and saved in [WAVE format](https://fr.wikipedia.org/wiki/Waveform_Audio_File_Format). To reduce the training duration, it's important to limit the character-set of the TTS-model. This can be done by converting the capital letters to lowercase letters and to specify in the training script only the characters used in the dataset. Capital letters are not required for TTS. The structure of the transcription-ID list must be in csv format with the pipe as delimiter. Here is an extract of the required `metadata.csv` file :     
+```
+0000e52f851b4306b0c4243fcfa5d9ef|de stiermer stoung eendeiteg am abseits.
+00010b2fe6c842112233440c752c049f|an der vakanz hunn ech d'klappluede frësch ugestrach.
+0006485c685acec081569083717a6b0a|meng bomi huet fréier alt emol en zigarillo gefëmmt.
+000abe4693b1f5ea390ce3d0384d8ec6|nomade wandere mat hirem véi dohin, wou et eppes ze friesse fënnt.
+000acd1203fe149631ce6ec64e35a414|de staat encouragéiert jonk leit, hir eegen entreprise ze grënnen.
+000d72418e2cd06998d1fa8b34c4b47a|wäsch d'wonn uerdentlech aus, ier s de se desinfizéiers!
+```
 
