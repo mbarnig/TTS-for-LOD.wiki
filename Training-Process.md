@@ -4,3 +4,5 @@ I switch to the folder `E:\TTS-for-LOD\TTS\` with the `cd command` and check tha
 2. to check the correct working of the NVIDIA CUDA card : `python test-cuda.py`    
 3. to run the training : `python train_vits_max_kuborn.py`   
 ### 2. First Feedback
+
+### 3. Steps, Epochs, 
