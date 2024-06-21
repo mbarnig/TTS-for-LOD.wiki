@@ -4,7 +4,7 @@ The original dataset provided by the LOD-Team from ZLS comprises two files :
 * a zipped archive `240301_LOD_Beispiller_audio.zip` with 3.908 female and 39.836 male audio records
 * an Excel file `240301_LOD_Beispiller-mat-Audio.xlsx` with 43.745 rows and 3 columns      
 
-The audio files are samples with 96 KHz or 44,05 Khz encoded in MPEG-4 audio (extension .ma4) format.   
+The audio files are samples with 96 KHz or 44,1 Khz encoded in MPEG-4 audio (extension .ma4) format.   
 The Excel file is structured as follows :     
 
 <html xmlns:v="urn:schemas-microsoft-com:vml"
@@ -86,5 +86,5 @@ Du muss de Fanger weisen, wann   s de eppes wëlls soen! | M | 1ef579ad0f3f86cba
 
 The third column (ID) contains the name of the related audio file.
 ### 2. Required  dataset structure
-
+To avoid memory overflows, the audio files must be sampled with maximal 22.05 KHz and saved in [WAVE format](https://fr.wikipedia.org/wiki/Waveform_Audio_File_Format). To reduce the training duration, it's important to limit the character-set of the TTS-model. This can be done by converting the capital letters to lowercase letters and to specify in the training script only the characters used in the dataset. Capital letters are not required for TTS. The structure of the transcription-ID list must be in csv format with the pipe as delimiter. 
 
