@@ -4,6 +4,85 @@ The original dataset provided by the LOD-Team from ZLS comprises two files :
 * a zipped archive `240301_LOD_Beispiller_audio.zip` with 3.908 female and 39.836 male audio records
 * an Excel file `240301_LOD_Beispiller-mat-Audio.xlsx` with 43.745 rows and 3 columns      
 
-The audio files are samples with 96 KHz or 44,05 Khz encoded in MPEG-4 audio (extension .ma4) format.
+The audio files are samples with 96 KHz or 44,05 Khz encoded in MPEG-4 audio (extension .ma4) format.   
+The Excel file is structured as follows :     
+
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/mbarn/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/mbarn/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:|;
+	mso-displayed-thousand-separator:"\.";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl65
+	{font-weight:700;
+	text-align:center;}
+.xl66
+	{text-align:left;}
+.xl67
+	{text-align:center;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+Text | Voice | ID
+-- | -- | --
+De Stiermer stoung eendeiteg   am Abseits. | F | 0000e52f851b4306b0c4243fcfa5d9ef
+An der Vakanz hunn ech   d'Klappluede frësch ugestrach. | F | 00010b2fe6c842112233440c752c049f
+Kanns de mer   Desinfektiounsmëttel, Seef a Shampoing aus der Drogerie matbréngen? | M | 1ef230b475719e727c18be902b652513
+An de pittoreske Gaasse vun   der Alstad hale sech vill Touristen op. | M | 1ef2a7910316b4fe6964ce3548ec16c1
+De Bauer ass amgaang, Mëscht   ze spreeden. | M | 1ef3320cb679b41a61df29e6ad3b4aa8
+Du muss de Fanger weisen, wann   s de eppes wëlls soen! | M | 1ef579ad0f3f86cbad3c8d96a9b0d432
+
+
+
+</body>
+
+</html>
+
 
 
