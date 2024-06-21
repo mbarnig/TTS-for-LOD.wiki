@@ -13,11 +13,8 @@ from TTS.utils.audio import AudioProcessor
 
 output_path = "D:\\NEWTTS\\TTS\\dataset\\"
 dataset_config = BaseDatasetConfig(
-    formatter="thorsten", meta_file_train="metadata.csv", path=os.path.join(output_path, "kuborn-lb/")
+    formatter="luxembourgish", meta_file_train="metadata.csv", path=os.path.join(output_path, "kuborn-lb/")
 )
-
-print("Hello")
-
 
 audio_config = VitsAudioConfig(
     sample_rate=22050,
@@ -41,13 +38,10 @@ config = VitsConfig(
     epochs=1000,
     text_cleaner="phoneme_cleaners",
     use_phonemes=False,
-    # phoneme_language="de",
-    # phoneme_cache_path=os.path.join(output_path, "phoneme_cache"),
     compute_input_seq_cache=True,
     print_step=25,
     print_eval=True,
     mixed_precision=True,
-    # datasets=dataset_config,
     characters=CharactersConfig(
         characters_class="TTS.tts.models.vits.VitsCharacters",
         pad="<PAD>",
