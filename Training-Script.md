@@ -100,3 +100,4 @@ trainer = Trainer(
 if __name__ == '__main__':
     trainer.fit()
 ```
+For simplification I copied this script with the name `train_vits_max_kuborn.py`at the root level of my forked Coqui-TTS repository.
