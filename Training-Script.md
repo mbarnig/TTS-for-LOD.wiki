@@ -57,7 +57,7 @@ config = VitsConfig(
         "wéi e wanderer, deen an ee waarme mantel agepak war, iwwert de wee koum.",
         "si goufen sech eens, datt deejéinege fir dee stäerkste gëlle sollt, deen de wanderer forcéiere géif, säi mantel auszedoen.",
         "dunn huet d'sonn d'loft mat hire frëndleche strale gewiermt, a schonn no kuerzer zäit huet de wanderer säi mantel ausgedoen.",
-        "do huet den Nordwand missen zouginn, datt d'sonn vun hinnen zwee dee stäerkste wier.",
+        "do huet den nordwand missen zouginn, datt d'sonn vun hinnen zwee dee stäerkste wier.",
     ],
     output_path=output_path,
     datasets=[dataset_config],
