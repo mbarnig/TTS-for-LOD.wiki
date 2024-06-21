@@ -101,6 +101,6 @@ There exist several ways to change the sampling rate of the audio files. In the 
 
 ![fre:ac](https://github.com/mbarnig/TTS-for-LOD/blob/main/pictures/fre-ac.png)
 
-The conversion process takes a while. I zipped the resulting resamples audio files in an archive `wavs.zip` and uploaded the data into the dataset folder in the present Github repository.     
+The conversion process takes a while. I zipped the resulting resamples audio files in an archive `wavs.zip` and uploaded the data into the dataset folder in my [HuggingFace account](https://huggingface.co/datasets/mbarnig/Luxembourgish-TTS-for-LOD/tree/main), because the size of files into a Github repository cannot exceed 25 MB and the archive has 4.5 GB.     
 
 To convert the transcription file in the required format you need only standard Excel skills. Delete the rows with female voices, delete the voice column, change the text in lowercase, select the pipe delimiter in the menu `files -> options -> advanced`, check that the encoding of the text is UTF-8 format and export the Excel sheet as `metadata.csv` file. I uploaded the file into the dataset folder in the present repository.
