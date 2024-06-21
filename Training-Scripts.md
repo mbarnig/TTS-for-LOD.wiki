@@ -1,4 +1,4 @@
-I modified the Coqui-TTS VITS training script as follows to handle the luxembourgish dataset without using phonemes :    
+I modified the Coqui-TTS-VITS training script as follows to handle the luxembourgish dataset without using phonemes :    
 ```python
 import os
 
