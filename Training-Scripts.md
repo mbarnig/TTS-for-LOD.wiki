@@ -11,7 +11,7 @@ from TTS.tts.models.vits import CharactersConfig, Vits, VitsArgs, VitsAudioConfi
 from TTS.tts.utils.text.tokenizer import TTSTokenizer
 from TTS.utils.audio import AudioProcessor
 
-output_path = "D:\\NEWTTS\\TTS\\dataset\\"
+output_path = "E:\\TTS-for-LOD\\TTS\\dataset\\"
 dataset_config = BaseDatasetConfig(
     formatter="luxembourgish", meta_file_train="metadata.csv", path=os.path.join(output_path, "kuborn-lb/")
 )
