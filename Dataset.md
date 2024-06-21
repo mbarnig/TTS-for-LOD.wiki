@@ -96,6 +96,6 @@ To avoid memory overflows, the audio files must be sampled with maximal 22.05 KH
 000d72418e2cd06998d1fa8b34c4b47a|wäsch d'wonn uerdentlech aus, ier s de se desinfizéiers!
 ```
 Pay attention that the text is encoded in UTF-8 format.
-### 3. Dataset conversion
+### 3. Dataset Conversion
 
 
