@@ -8,6 +8,5 @@ I did some small modifications in the forked repository. First I added a small P
 Next I added the following lines in the script ` ` to handle the 
 
 ### 3. Installation of Coqui-TTS
-To install the Coqui-TTS tools, I cloned the forked repository into the folder `TTS-for-LOD` on my Samsung disk E with the command    
-`git clone https://github.com/mbarnig/Coqui-TTS.git`.  
+To install the Coqui-TTS tools, I cloned the forked repository into the folder `TTS-for-LOD` on my Samsung disk E with the command `git clone https://github.com/mbarnig/Coqui-TTS.git`.  
  
