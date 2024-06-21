@@ -1,1 +1,1 @@
-abc
+I copied the training script with the name `train_vits_max_kuborn.py` into the folder `E:\TTS-for-LOD\TTS\`.
