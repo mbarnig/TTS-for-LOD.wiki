@@ -1,1 +1,1 @@
-I copied the training script with the name `train_vits_max_kuborn.py` into the folder `E:\TTS-for-LOD\TTS\`.
+I switched to the folder `E:\TTS-for-LOD\TTS\` wit the cd command and copied the training script with the name `train_vits_max_kuborn.py` into this folder.
