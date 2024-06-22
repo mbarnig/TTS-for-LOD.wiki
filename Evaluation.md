@@ -24,8 +24,8 @@ After each completion of 25 steps (this configuration parameter is defined in th
      | > step_time: 10.9037  (6.006802409998102)
      | > loader_time: 0.5829  (0.5791234892540256)
 ```
-These metrics are the training statistics.    
-
+These metrics are the training statistics.  
+### 2. Epoch Feedback 
 After step 1233, a new epoch begins. But first, an evaluation of the last epoch is done. The following metrics are displayed in the terminal in 25 
 blocks = steps (398 samples / 16 samples per batch = 25 steps).   
 ```
