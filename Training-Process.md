@@ -13,7 +13,9 @@ A sample is a single row of data, one audio file with the related transcription.
 A whole training run, where the algorithm runs once through all training samples, is called an epoch. By dividing the number of training samples by the batch size 32 we obtain a number of 1.233 steps to iterate through one epoch. The current training results are printed every 25 steps. At the end of an epoch an evaluation is done. 398 samples are evaluated in batches of 16 samples, resulting in 25 steps. The evaluation results are compared with the preceding results and a best-model is saved if the results improved. The scalars of the different parameters are printed in the terminal after each epoch. At the same time, the sentences specified in the training script are synthesized and allow to examine the progress of the audio quality during the training. All the results can be viewed in realtime with the [Tensorboard Tool](https://github.com/mbarnig/TTS-for-LOD/wiki/Tensorboard) created by Google.       
 
 I defined 5 sentences for the audio control in the training script. It's usual to define a high value for the number of epochs (for example 1.000 in our case) and to stop the training process if the audio quality is good or if the scalars are no longer decreasing.
- 
+
+### Continuous Feedback 
+During the training process, a continuous flow of metrics are displayed in the terminal to show the progress and the performance of the trained model. My Wiki-Page [Evaluation]( presents and explains these metrics.  
 
 
 
