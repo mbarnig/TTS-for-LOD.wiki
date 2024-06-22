@@ -1,2 +1,2 @@
-### VITS
-
+### Coqui-TTS Models
+Even without the support from the staff of the CoquiAI start-up which was shut down early 2024, Coqui-TTS is still the largest open-source project for voice synthesis and voice cloning. Coqui-TTS provides implementations for 13 spectrogram models (Tacotron, Tacotron 2, Glow-TTS, Speedy-Speech, Align-TTS, FastPitch, FastSpeech, FastSpeech 2, SC-GlowTTS, Capacitron, OverFlow, Neural HMM TTS and Delightful TTS), for 8 vocoders (MelGAN, MultiBandMelGAN, ParallelWaveGAN, GAN-TTS discriminators, WaveRNN, WaveGrad, HiFiGAN, UnivNet) and 5 end-to-end models (XTTS, VITS, YOURTTS, Tortoise and Bark). The community developped also different tools for speaker encoding and voice conversion and created several attention methods.
