@@ -27,4 +27,21 @@ After each completion of 25 steps (this configuration parameter is defined in th
 These metrics are the training statistics.    
 
 After step 1233, a new epoch begins. But first, an evaluation of the last epoch is done. The following metrics are displayed in the terminal in 25 
-blocks (
+blocks = steps (398 samples / 16 samples per batch = 25 steps).   
+```
+    --> STEP: 0
+     | > loss_disc: 2.496549606323242  (2.496549606323242)
+     | > loss_disc_real_0: 0.1999395489692688  (0.1999395489692688)
+     | > loss_disc_real_1: 0.21423761546611786  (0.21423761546611786)
+     | > loss_disc_real_2: 0.21206657588481903  (0.21206657588481903)
+     | > loss_disc_real_3: 0.21744751930236816  (0.21744751930236816)
+     | > loss_disc_real_4: 0.1928769201040268  (0.1928769201040268)
+     | > loss_disc_real_5: 0.23872263729572296  (0.23872263729572296)
+     | > loss_0: 2.496549606323242  (2.496549606323242)
+     | > loss_gen: 2.250887393951416  (2.250887393951416)
+     | > loss_kl: 1.8777085542678833  (1.8777085542678833)
+     | > loss_feat: 5.428119659423828  (5.428119659423828)
+     | > loss_mel: 22.569669723510742  (22.569669723510742)
+     | > loss_duration: 1.5732102394104004  (1.5732102394104004)
+     | > loss_1: 33.6995964050293  (33.6995964050293)
+```
