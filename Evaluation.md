@@ -48,5 +48,6 @@ steps = blocks (398 samples / 16 samples per batch = 25 steps).
 ### 3. Metric Values
 
 ### 4. Best Model
+After the evaluation at the end of the first epoch, the model containing the values of the 
 
 ### 5. Checkpoint
