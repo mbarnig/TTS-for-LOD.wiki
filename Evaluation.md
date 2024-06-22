@@ -50,3 +50,4 @@ steps = blocks (398 samples / 16 samples per batch = 25 steps).
 ### 4. Best Model
 After the evaluation at the end of the first epoch, the file containing the values of the 83.059.756 model parameters is saved as `best_model.pth` and a copy of this file is saved as `best_model_1233.pth`. If the models at the next evaluations are more accurate, both files are replaced. The current number of steps is updated in the filename of the copy, for example `best_model_2466.pth`, `best_model_3699.pth`, `best_model_6165.pth` etc.
 ### 5. Checkpoint
+After 10.000 steps (this configuration parameter is defined in the training script), the current model is saved as `checkpoint_10000.pth`.
