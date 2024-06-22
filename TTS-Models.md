@@ -3,4 +3,4 @@ Even without the support from the staff of the CoquiAI start-up which was shut d
 ### 2. VITS Model
 Based on my experience with my earlier TTS projects for the Luxembourgish language, I concluded that the VITS model is best suited for the TTS-training of low resource languages. [VITS](https://docs.coqui.ai/en/stable/models/vits.html) (Conditional Variational Autoencoder with Adversarial Learning for End-to-End Text-to-Speech) is an end-to-end (encoder -> vocoder together) TTS model that takes advantage of SOTA DL techniques like GANs, VAE, Normalizing Flows. It does not require external alignment annotations and learns the text-to-audio alignment using MAS, as explained in the [original paper](https://arxiv.org/pdf/2106.06103). The model architecture is a combination of GlowTTS encoder and HiFiGAN vocoder.
 ### 3. VITS Parameters
-
+There exist two types of parameters for the TTS-model. The configuration parameters control the training process. The parameter values that differ from the default values are defined in the [training script](https://github.com/mbarnig/TTS-for-LOD/wiki/Training-Script). Examples : `print_step=25, print_eval=True, batch_size=32, ...`.
