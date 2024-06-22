@@ -45,3 +45,4 @@ blocks = steps (398 samples / 16 samples per batch = 25 steps).
      | > loss_duration: 1.5732102394104004  (1.5732102394104004)
      | > loss_1: 33.6995964050293  (33.6995964050293)
 ```
+### Metric Values
