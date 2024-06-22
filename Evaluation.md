@@ -46,3 +46,7 @@ steps = blocks (398 samples / 16 samples per batch = 25 steps).
      | > loss_1: 33.6995964050293  (33.6995964050293)
 ```
 ### 3. Metric Values
+
+### 4. Best Model
+
+### 5. Checkpoint
