@@ -103,6 +103,7 @@ There exist several ways to change the format m4a of the audio files to the wav 
 
 The conversion process takes a while. 
 
+### 4. Dataset Resampling
 
 I zipped the resulting resamples audio files in an archive `wavs.zip` and uploaded the data into the dataset folder in my [HuggingFace account](https://huggingface.co/datasets/mbarnig/Luxembourgish-TTS-for-LOD/tree/main), because the size of files into a Github repository cannot exceed 25 MB and this archive has 4.61 GB.     
 
