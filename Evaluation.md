@@ -60,10 +60,12 @@ The metrics used to evaluate the progress and performance of the training progre
 * current_lr_0 and current_lr_1
 * step_time
 * loader_time
-After each epoch 
+After each epoch, the metrics are compared with the values of the preceding epoch. Better values are shown in green, worse values in red.
+
+![metrics after each epoch](https://github.com/mbarnig/TTS-for-LOD/blob/main/pictures/metrics-tts-1.png)
 
 
 ### 4. Best Model
-After the evaluation at the end of the first epoch, the file containing the values of the 83.059.756 model parameters is saved as `best_model.pth` and a copy of this file is saved as `best_model_1233.pth`. If the models at the next evaluations are more accurate, both files are replaced. The current number of steps is updated in the filename of the copy, for example `best_model_2466.pth`, `best_model_3699.pth`, `best_model_6165.pth` etc.
+After the evaluation at the end of the first epoch, the file containing the values of the 83.059.756 model parameters is saved as `best_model.pth` and a copy of this file is saved as `best_model_1233.pth`. If the model at the next evaluations is more accurate, both files are replaced. The current number of steps is updated in the filename of the copy, for example `best_model_2466.pth`, `best_model_3699.pth`, `best_model_6165.pth` etc.
 ### 5. Checkpoint
 After 10.000 steps (this configuration parameter is defined in the training script), the current model is saved as `checkpoint_10000.pth`. The same is done at step 20.000, 30.000 and so on.
