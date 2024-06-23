@@ -9,7 +9,8 @@ x = torch.rand(5, 3)
 print(x) 
 print(torch.cuda.is_available()) 
 ```
-Next I added the following lines in the script ` ` to handle the 
+Next I added the following lines in the script ` ` to handle the Luxembourgish language.
+(coming soon).
 
 ### 3. Installation of Coqui-TTS
 To install the Coqui-TTS tools, I cloned the forked repository into the folder `TTS-for-LOD` on my Samsung disk E with the command `git clone https://github.com/mbarnig/Coqui-TTS.git`.  
