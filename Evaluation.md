@@ -1,5 +1,5 @@
 ### 1. Print Steps Feedback
-After each completion of 25 steps (this configuration parameter is defined in the training script) the following list of metrics are displayed in the terminal :    
+After each completion of 25 steps (this configuration parameter is defined in the training script), the following list of metrics are displayed in the terminal :    
 ```
  --> TIME: 2024-06-22 16:58:45 -- STEP: 1076/1233 -- GLOBAL_STEP: 35600
      | > loss_disc: 2.601724863052368  (2.5608400611629265)
@@ -26,7 +26,7 @@ After each completion of 25 steps (this configuration parameter is defined in th
 ```
 These metrics are the training statistics.  
 ### 2. Epoch Feedback 
-After step 1233, a new epoch begins. But first, an evaluation of the last epoch is done. The following metrics are displayed in the terminal in 25 
+After step 1.233, a new epoch begins. But first, an evaluation of the last epoch is done. The following metrics are displayed in the terminal in 25 
 steps = blocks (398 samples / 16 samples per batch = 25 steps).   
 ```
     --> STEP: 0
