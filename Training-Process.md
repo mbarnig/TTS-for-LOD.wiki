@@ -21,5 +21,5 @@ During the training process, a continuous flow of metrics are displayed in the t
 ### 5. NVIDIA Management
 The command `nvidia-smi` returns a monitor view about the usage of the GPU.
 
-![nvidia-smi](
+![nvidia-smi](https://github.com/mbarnig/TTS-for-LOD/blob/main/pictures/nvidia-smi.png)
 
