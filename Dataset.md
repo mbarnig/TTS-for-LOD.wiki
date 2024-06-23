@@ -110,3 +110,7 @@ I zipped the resulting resampled audio files in an archive `wavs.zip` and upload
 
 ### 5. Dataset Text File
 To convert the transcription file in the required format you need only standard Excel skills. Delete the rows with female voices, delete the voice column, change the text in lowercase, select the pipe delimiter in the menu `files -> options -> advanced`, check that the encoding of the text is UTF-8 format and export the Excel sheet as `metadata.csv`. I uploaded the file into the same [HuggingFace folder](https://huggingface.co/datasets/mbarnig/Luxembourgish-TTS-for-LOD/tree/main) as the audio archive.
+
+### 6. Cleaning Dataset
+During the first training run, I stated that the loss was not decreasing as expected. I was afraid that the data set contained some irregularities.
+An automatic check of the quality of the audio files didn't reveal any abnormality. I created a python script to do a hearing of the audio files. The program is included in the script folder of the present repository. 
