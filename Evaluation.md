@@ -59,7 +59,8 @@ The metrics used to evaluate the progress and performance of the training progre
 * amp_scaler
 * current_lr_0 and current_lr_1
 * step_time
-* loader_time
+* loader_time     
+
 After each epoch, the metrics are compared with the values of the preceding epoch. Better values are shown in green, worse values in red.
 
 ![metrics after each epoch](https://github.com/mbarnig/TTS-for-LOD/blob/main/pictures/metrics-tts-1.png)
