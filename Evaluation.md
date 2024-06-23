@@ -65,7 +65,7 @@ After each epoch, the metrics are compared with the values of the preceding epoc
 
 ![metrics after each epoch](https://github.com/mbarnig/TTS-for-LOD/blob/main/pictures/metrics-tts-1.png)
 
-It's not necessary to compare the individual metrics values, because Google provides a valuable tool called [TensorBoard]() to view the training progress in graphical form.
+It's not necessary to compare the individual metrics values, because Google provides a valuable tool called [TensorBoard](https://github.com/mbarnig/TTS-for-LOD/wiki/Tensorboard) to view the training progress in graphical format.
 ### 4. Best Model
 After the evaluation at the end of the first epoch, the file containing the values of the 83.059.756 model parameters is saved as `best_model.pth` and a copy of this file is saved as `best_model_1233.pth`. If the model at the next evaluations is more accurate, both files are replaced. The current number of steps is updated in the filename of the copy, for example `best_model_2466.pth`, `best_model_3699.pth`, `best_model_6165.pth` etc.
 ### 5. Checkpoint
