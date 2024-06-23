@@ -113,4 +113,5 @@ To convert the transcription file in the required format you need only standard 
 
 ### 6. Cleaning Dataset
 During the first training run, I stated that the loss was not decreasing as expected. I was afraid that the data set contained some irregularities.
-An automatic check of the quality of the audio files didn't reveal any abnormality. I created a python script to do a hearing of the audio files. The program is included in the script folder of the present repository. 
+An automatic check of the quality of the audio files didn't reveal any abnormality. I created a python script to do a hearing of the audio files. The program is included in the script folder of the present repository. I discovered that in the first 500 male audio files, 32 were female voices. I estimate that in the male dataset about 2.560 files are female. I tried several scripts to identify the files with female voices, based on pitch or other speech parameters, without success. I continued the training of the male voice during 5 days up to the threshold of 50,000 steps. Before executing a final training with the expected quality, a cleaning of the dataset is required.
+To 
