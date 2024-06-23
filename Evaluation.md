@@ -46,6 +46,22 @@ steps = blocks (398 samples / 16 samples per batch = 25 steps).
      | > loss_1: 33.6995964050293  (33.6995964050293)
 ```
 ### 3. Metric Values
+The metrics used to evaluate the progress and performance of the training progress are the following :   
+* loss_0 and loss_1      
+* loss_disc     
+* loss_disc_real_0 up to loss_disc_real_6    
+* grad_norm_0 and grad_norm_1
+* loss_gen
+* loss_kl
+* loss_feat
+* loss_mel
+* loss_duration
+* amp_scaler
+* current_lr_0 and current_lr_1
+* step_time
+* loader_time
+After each epoch 
+
 
 ### 4. Best Model
 After the evaluation at the end of the first epoch, the file containing the values of the 83.059.756 model parameters is saved as `best_model.pth` and a copy of this file is saved as `best_model_1233.pth`. If the models at the next evaluations are more accurate, both files are replaced. The current number of steps is updated in the filename of the copy, for example `best_model_2466.pth`, `best_model_3699.pth`, `best_model_6165.pth` etc.
