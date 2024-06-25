@@ -25,6 +25,6 @@ The command `nvidia-smi` returns a monitor view about the usage of the GPU.
 
 ### 6. Training Interruption
 If the training process ends with an error (for example because of a CUDA memory overflow), it can be continued with the following command :    
-`python train_vits_max_kuborn.py --continue_path  dataset/
-
+`python train_vits_max_kuborn.py --continue_path  dataset/kuborn-lb/vits_max_kuborn_lb-June-19-2024_08+59PM-dbf1a08a`    
+The continue_path points to the folder where the training- and evaluation results are saved.
 
