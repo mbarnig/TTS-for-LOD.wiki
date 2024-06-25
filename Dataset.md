@@ -86,7 +86,7 @@ Du muss de Fanger weisen, wann   s de eppes wëlls soen! | M | 1ef579ad0f3f86cba
 
 The third column (ID) contains the name of the related audio file.
 ### 2. Dataset Check
-To verify the consistency of the dataset, I did a [quick check]( with a python script written by ChatGPT-4o.
+To verify the consistency of the dataset, I did a [quick check](https://github.com/mbarnig/TTS-for-LOD/wiki/Dataset-Check) with a python script written by ChatGPT-4o.
 ### 3. Required  Dataset Structure
 To avoid memory overflows, the audio files must be sampled with maximal 22.05 KHz and saved in [WAVE format](https://fr.wikipedia.org/wiki/Waveform_Audio_File_Format). To reduce the training duration, it's important to limit the character-set of the TTS-model. This can be done by converting the capital letters to lowercase letters and to specify in the training script only the characters used in the dataset. Capital letters are not required for TTS. The structure of the transcription-ID list must be in csv format with the pipe as delimiter. Here is an extract of the required `metadata.csv` file :     
 ```
