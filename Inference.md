@@ -1,1 +1,1 @@
-<audio id=waveform src="audio/checkpoint_50000.wav></audio>
+<audio id=waveform src="audio/checkpoint_50000.wav"></audio>
