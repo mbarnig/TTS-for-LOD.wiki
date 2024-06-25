@@ -59,3 +59,6 @@ Ensure the Excel file is in a format readable by pandas (e.g., .xlsx).
 Ensure the folder path and file names are correct and correspond to the actual files you want to check.     
 This script assumes that the file names listed in the Excel column exactly match the names of the files in the folder. If there are extensions or case differences, you might need to adjust the script accordingly.    
 
+------------------
+The program works like a charm. Since a few weeks, I always refer to ChatGPT to program small python scripts needed to progress with my projects. It's very efficient, up-to-date and reliable.
+
