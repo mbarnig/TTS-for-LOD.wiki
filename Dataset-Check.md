@@ -48,10 +48,10 @@ Run the script:
 `python check_files.py`
 
 When prompted, enter:     
-The path to the Excel file.      
-The sheet name containing the file list.      
-The column name where the file names are listed.     
-The path to the folder containing your audio files.     
+* The path to the Excel file.      
+* The sheet name containing the file list.      
+* The column name where the file names are listed.     
+* The path to the folder containing your audio files.     
 The script will then check if all files listed in the specified Excel column are present in the specified folder and will print the result.     
 
 Notes:     
