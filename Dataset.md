@@ -85,7 +85,9 @@ Du muss de Fanger weisen, wann   s de eppes wëlls soen! | M | 1ef579ad0f3f86cba
 </html>     
 
 The third column (ID) contains the name of the related audio file.
-### 2. Required  Dataset Structure
+### 2. Dataset Check
+
+### 3. Required  Dataset Structure
 To avoid memory overflows, the audio files must be sampled with maximal 22.05 KHz and saved in [WAVE format](https://fr.wikipedia.org/wiki/Waveform_Audio_File_Format). To reduce the training duration, it's important to limit the character-set of the TTS-model. This can be done by converting the capital letters to lowercase letters and to specify in the training script only the characters used in the dataset. Capital letters are not required for TTS. The structure of the transcription-ID list must be in csv format with the pipe as delimiter. Here is an extract of the required `metadata.csv` file :     
 ```
 0000e52f851b4306b0c4243fcfa5d9ef|de stiermer stoung eendeiteg am abseits.
@@ -96,20 +98,20 @@ To avoid memory overflows, the audio files must be sampled with maximal 22.05 KH
 000d72418e2cd06998d1fa8b34c4b47a|wäsch d'wonn uerdentlech aus, ier s de se desinfizéiers!
 ```
 Pay attention that the text is encoded in UTF-8 format.
-### 3. Dataset Format Conversion
+### 4. Dataset Format Conversion
 There exist several ways to change the format m4a of the audio files to the wav format. In the past I used a Python script on my Linux-Ubuntu desktop to execute the conversion process. This time on Windows 11 it's easier to use a standard Windows tool, for example the [free audio converter fr:ac](https://www.freac.org/).
 
 ![fre:ac](https://github.com/mbarnig/TTS-for-LOD/blob/main/pictures/fre-ac.png)
 
 The conversion process takes a while. 
 
-### 4. Dataset Resampling
+### 5. Dataset Resampling
 To change the sample rate of the audio files from 96 KHz or 44,1 Khz to the required 22,05 KHz, I used the python resampling script from Coqui-TTS :    
 `python TTS/bin/resample.py --input_dir E:/TTS-for-LOD/TTS/dataset/wavsin/ --output_dir E:/TTS-for-LOD/TTS/dataset/wavs/ --output_sr 22050`   
 I zipped the resulting resampled audio files in an archive `wavs.zip` and uploaded the data into the dataset folder in my [HuggingFace account](https://huggingface.co/datasets/mbarnig/Luxembourgish-TTS-for-LOD/tree/main), because the size of files into a Github repository cannot exceed 25 MB and this archive has 4.61 GB.     
 
-### 5. Dataset Text File
+### 6. Dataset Text File
 To convert the transcription file in the required format you need only standard Excel skills. Delete the rows with female voices, delete the voice column, change the text in lowercase, select the pipe delimiter in the menu `files -> options -> advanced`, check that the encoding of the text is UTF-8 format and export the Excel sheet as `metadata.csv`. I uploaded the file into the same [HuggingFace folder](https://huggingface.co/datasets/mbarnig/Luxembourgish-TTS-for-LOD/tree/main) as the audio archive.
 
-### 6. Cleaning Dataset
+### 7. Cleaning Dataset
 During the first training run, I discovered that the loss was not decreasing as expected. I was afraid that the data set contained some irregularities. An automatic check of the quality of the audio files didn't reveal any abnormality. I created a python script to do a manual hearing of the audio files. The program `play-wavs.py` is included in the script folder of the present repository. I discovered that in the first 500 male audio files, 32 were female voices. I estimate that in the male dataset about 2.560 files are female. I tried several scripts to identify the files with female voices, based on pitch or other speech parameters, without success. I continued the training of the male voice during 5 days up to the threshold of 50,000 steps. Before executing a final training with the expected quality, a cleaning of the dataset is required.
