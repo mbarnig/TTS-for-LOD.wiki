@@ -23,3 +23,6 @@ The command `nvidia-smi` returns a monitor view about the usage of the GPU.
 
 ![nvidia-smi](https://github.com/mbarnig/TTS-for-LOD/blob/main/pictures/nvidia-smi.png)
 
+### 6. Training Interruption
+If the training process ends with an error (for example because of a CUDA memory overflow), it can be continued with the following command :    
+`python python train --continue_path /content/gdrive/MyDrive/tts/vits_vctk-May-06-2023_11+41AM-0000000
