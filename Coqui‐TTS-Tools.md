@@ -9,8 +9,20 @@ x = torch.rand(5, 3)
 print(x) 
 print(torch.cuda.is_available()) 
 ```
-Next I added the following lines in the script ` ` to handle the Luxembourgish language.
-(coming soon).
+Next I added the following function to the script `TTS/tts/datasets/formatters.py ` to handle the luxembourgish dataset with the audio files recorded by Max Kuborn  :        
+```python
+def max_kuborn(root_path, meta_file, **kwargs):  # pylint: disable=unused-argument
+    txt_file = os.path.join(root_path, meta_file)
+    items = []
+    speaker_name = "MaxKuborn"
+    with open(txt_file, "r", encoding="utf-8") as ttf:
+        for line in ttf:
+            cols = line.split("|")
+            wav_file = os.path.join(root_path, "wavs", cols[0] + ".wav")
+            text = cols[1]
+            items.append({"text": text, "audio_file": wav_file, "speaker_name": speaker_name, "root_path": root_path})
+    return items
+```
 
 ### 3. Installation of Coqui-TTS
 To install the Coqui-TTS tools, I cloned the forked repository into the folder `TTS-for-LOD` on my Samsung disk E with the command `git clone https://github.com/mbarnig/Coqui-TTS.git`.  
