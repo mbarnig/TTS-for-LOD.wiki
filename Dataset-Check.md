@@ -1,9 +1,10 @@
 To examine the dataset, I asked ChatGPT-4o to write a python script to check if all files listed in the excel column are included in the audio folder. Here is the answer :    
   
-To check if all files listed in an Excel column are present in an audio folder, we can use the pandas library to read the Excel file and the os library to check for the presence of the files in the specified folder.
+To check if all files listed in an Excel column are present in an audio folder, we can use the pandas library to read the Excel file and the os library to check for the presence of the files in the specified folder.    
+
 Requirements:
 
-Install the required libraries if you haven't already:
+Install the required libraries if you haven't already:      
 `pip install pandas openpyxl`  
 
 Script:
