@@ -1,1 +1,1 @@
-[checkpoint 50000](https://github.com/mbarnig/TTS-for-LOD/blob/main/audio/speech-50000-norwand.wav)
+<audio id=waveform src="audio/checkpoint_50000.wav></audio>
