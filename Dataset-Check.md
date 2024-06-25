@@ -42,10 +42,9 @@ if __name__ == "__main__":
     # Check if all files listed in the Excel column are in the folder
     check_files_in_folder(excel_file_path, sheet_name, column_name, folder_path)
 ```
-How to Use:
-
-    Save the script to a file, for example, check_files.py.
-Run the script:    
+How to Use:    
+Save the script to a file, for example, check_files.py .       
+Run the script:      
 `python check_files.py`
 
 When prompted, enter:     
