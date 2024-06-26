@@ -7,7 +7,7 @@ tts --text "an der zäit hunn sech den nordwand an d'sonn gestridden, wie vun hi
 ``` 
 ### 2. Male Speech Examples
 You can listen hereafter to the speech examples of audio files generated with the the TTS-model of Max Kuborn for five different checkpoints :   
- https://github.com/mbarnig/TTS-for-LOD/blob/main/audio/kuborn-speech-10000-nordwand.mp4
+audio/kuborn-speech-10000-nordwand.mp4
 
 
 
