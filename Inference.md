@@ -27,4 +27,6 @@ https://github.com/mbarnig/TTS-for-LOD/assets/1360633/e540f25b-86dc-48b6-9b68-d5
 
 https://github.com/mbarnig/TTS-for-LOD/assets/1360633/8e637fb9-5c9b-4183-91bf-96decbdd9f51
 
+https://github.com/mbarnig/TTS-for-LOD/assets/1360633/3c4c85d5-d287-498f-be78-6d110b3f0c64
+
 The training of the female voice is still in progress. The next checkpoint-audio files will be added gradually.
