@@ -12,7 +12,7 @@ I created the following repository types on HuggingFace, related to my luxembour
 
 ### 5. Female VITS Model
 
-### 6. Multilingual / Multivoice Model (lb, de, fr, en, pt)
+### 6. Multilingual / Multivoice VITS Model (lb, de, fr, en, pt)
 
 ### 7. Male TTS Demospace
 
