@@ -1,4 +1,4 @@
-I created the following repository types on HuggingFace related to my luxembourgish TTS-for-LOD project :   
+I created the following repository types on HuggingFace, related to my luxembourgish TTS-for-LOD project :   
 * datasets
 * models
 * spaces
