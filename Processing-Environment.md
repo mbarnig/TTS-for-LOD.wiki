@@ -29,6 +29,7 @@ CUDNN : E:\NVIDIA GPU Computing Toolkit\CUDA\v11.8\bin
 CUDNN : E:\NVIDIA GPU Computing Toolkit\CUDA\v11.8\include
 CUDNN : E:\NVIDIA GPU Computing Toolkit\CUDA\v11.8\lib\x64
 ```
+
 ### 8. Git
 To install the Coqui-TTS Tools we need [Git for Windows](https://git-scm.com/download/win). I installed the portable 64 bit Git version on the Samsung disk E.
 ### 9. Coqui-TTS-Tools
