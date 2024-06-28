@@ -13,7 +13,7 @@ To configure the NVIDIA graphic card, we must install the [CUDA Toolkit 11.8](ht
 
 ![cuda-toolkit](https://github.com/mbarnig/TTS-for-LOD/blob/main/pictures/cuda-toolkit.png)    
 
-I selected the options `windows, x86_64, 11, exe (local)` to download the base installer `cuda_11.8.0_522.06_windows.exe` and run the installation by following the instructions displayed on the on-screen prompts. Depending on the computer configuration, the installation of the [Microsoft Visual Studio](https://visualstudio.microsoft.com/fr/downloads/) (Microsoft Visual C++ 14.0) is required. I copied the content of the toolkit `NVIDIA GPU Computing Toolkit\CUDA\v11.8` to the root of the Samsung disk E. 
+I selected the options `windows, x86_64, 11, exe (local)` to download the base installer `cuda_11.8.0_522.06_windows.exe` and run the installation by following the instructions displayed on the on-screen prompts. I copied the content of the toolkit `NVIDIA GPU Computing Toolkit\CUDA\v11.8` to the root of the Samsung disk E. 
 ### 6. NVIDIA CUDNN v9.2.0
 The NVIDIA [CUDA® Deep Neural Network library](https://developer.nvidia.com/cudnn-downloads) (cuDNN) is a GPU-accelerated library of primitives for [deep neural networks](https://developer.nvidia.com/deep-learning). cuDNN provides highly tuned implementations for standard routines such as forward and backward convolution, attention, matmul, pooling, and normalization. 
 
@@ -32,5 +32,8 @@ CUDNN : E:\NVIDIA GPU Computing Toolkit\CUDA\v11.8\lib\x64
 ![environment-variables](https://github.com/mbarnig/TTS-for-LOD/blob/main/pictures/environment-variables.png)
 ### 8. Git
 To install the Coqui-TTS Tools we need [Git for Windows](https://git-scm.com/download/win). I installed the portable 64 bit Git version on the Samsung disk E.
-### 9. Coqui-TTS-Tools
+### 9. Visual Studio
+Depending on the computer configuration, the installation of the [Microsoft Visual Studio](https://visualstudio.microsoft.com/fr/downloads/) (Microsoft Visual C++ 14.0) is required before installing the CUDA tools or before installing the Coqui-TTS tools.
+
+### 10. Coqui-TTS-Tools
 The next Wiki-Page [Coqui-TTS-Tools](https://github.com/mbarnig/TTS-for-LOD/wiki/Coqui%E2%80%90TTS-Tools) explains how to install the Coqui-TTS scripts.
