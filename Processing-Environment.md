@@ -35,5 +35,10 @@ To install the Coqui-TTS Tools we need [Git for Windows](https://git-scm.com/dow
 ### 9. Visual Studio
 Depending on the computer configuration, the installation of the [Microsoft Visual Studio](https://visualstudio.microsoft.com/fr/downloads/) (Microsoft Visual C++ 14.0) is required before installing the CUDA tools or before installing the Coqui-TTS tools.
 
+![Visual Studio Tools](https://github.com/mbarnig/TTS-for-LOD/blob/main/pictures/visual-studio.png)
+
+![Visual Studio Tools 2](https://github.com/mbarnig/TTS-for-LOD/blob/main/pictures/visual-studio-2.png)
+
+
 ### 10. Coqui-TTS-Tools
 The next Wiki-Page [Coqui-TTS-Tools](https://github.com/mbarnig/TTS-for-LOD/wiki/Coqui%E2%80%90TTS-Tools) explains how to install the Coqui-TTS scripts.
