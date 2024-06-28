@@ -3,7 +3,7 @@ I started from scratch to create an AI processing environment on my labtop with 
 ### 2. Project Folder
 Training an AI TTS model with a large dataset requires a lot of storage space. I use an external disk (portable Samsung T7 disk) to store all data, software and tools related to the project. I created a specific folder `TTS-for-LOD` at the root of the Samsung disk.
 ### 3. Python 3.11
-The second step was to install [Python 3.11.0](https://www.python.org/downloads/release/python-3110/) released on October 24, 2022. I used the Windows installer (64 bit) with a file size of 24.0 MB.
+The second step was to install [Python 3.11.0](https://www.python.org/downloads/release/python-3110/) released on October 24, 2022. I used the Windows installer (64 bit) with a file size of 24.0 MB. Tag the "include pip" button before the start of the installation.
 ### 4. Virtual Environment
 The [venv module](https://docs.python.org/3/library/venv.html) supports creating lightweight “virtual environments”, each with their own independent set of Python packages installed in their [site](https://docs.python.org/3/library/site.html#module-site) directories. A virtual environment is created in the Windows Terminal (Powershell) with the command `python -m venv /path/to/new/virtual/environment`.     
 In my case the command is `python -m venv E:/TTS-for-LOD`.
