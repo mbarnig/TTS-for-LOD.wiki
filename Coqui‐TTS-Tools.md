@@ -11,10 +11,10 @@ print(torch.cuda.is_available())
 ```
 Next I added the following function to the script `TTS/tts/datasets/formatters.py ` to handle the luxembourgish dataset with the audio files recorded by Max Kuborn  :        
 ```python
-def max_kuborn(root_path, meta_file, **kwargs):  # pylint: disable=unused-argument
+def luxembourgish(root_path, meta_file, **kwargs):  # pylint: disable=unused-argument
     txt_file = os.path.join(root_path, meta_file)
     items = []
-    speaker_name = "MaxKuborn"
+    speaker_name = "Max-Kuborn"
     with open(txt_file, "r", encoding="utf-8") as ttf:
         for line in ttf:
             cols = line.split("|")
