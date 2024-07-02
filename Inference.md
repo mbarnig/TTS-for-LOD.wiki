@@ -25,7 +25,7 @@ I retrained the male model with a clean dataset. Here is the result for the chec
 https://github.com/mbarnig/TTS-for-LOD/assets/1360633/5befad80-1194-4bd6-9bf7-e810f312124d
 
 ### 3. Female Speech Examples 
-You can listen hereafter to the speech examples of audio files generated with the the female TTS-LOD-model of Max Kuborn of the first checkpoint :
+You can listen hereafter to the speech examples of audio files generated with the the female TTS-LOD-model :   
 
 https://github.com/mbarnig/TTS-for-LOD/assets/1360633/e540f25b-86dc-48b6-9b68-d5a5163f9866
 
