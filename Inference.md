@@ -20,6 +20,10 @@ https://github.com/mbarnig/TTS-for-LOD/assets/1360633/f1b89105-1095-4b7f-9cb8-b2
 
 The quality of the male LOD voice is lower than expected. One reason is the presence of [female voices labelled as M](https://github.com/mbarnig/TTS-for-LOD/wiki/Dataset#7-cleaning-dataset) in the dataset of Max Kuborn. 
 
+I retrained the male model with a clean dataset. Here is the result for the checkpoint 30.000.
+
+https://github.com/mbarnig/TTS-for-LOD/assets/1360633/5befad80-1194-4bd6-9bf7-e810f312124d
+
 ### 3. Female Speech Examples 
 You can listen hereafter to the speech examples of audio files generated with the the female TTS-LOD-model of Max Kuborn of the first checkpoint :
 
