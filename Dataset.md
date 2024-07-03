@@ -99,7 +99,7 @@ To avoid memory overflows, the audio files must be sampled with maximal 22.05 KH
 ```
 Pay attention that the text is encoded in UTF-8 format.
 ### 4. Dataset Format Conversion
-There exist several ways to change the format m4a of the audio files to the wav format. In the past I used a Python script on my Linux-Ubuntu desktop to execute the conversion process. This time on Windows 11 it's easier to use a standard Windows tool, for example the [free audio converter fr:ac](https://www.freac.org/).
+There exist several ways to change the format m4a of the audio files to the wav format. In the past I used a Python script on my Linux-Ubuntu desktop to execute the conversion process. This time on Windows 11 it's easier to use a standard Windows tool, for example the [free audio converter fre:ac](https://www.freac.org/).
 
 ![fre:ac](https://github.com/mbarnig/TTS-for-LOD/blob/main/pictures/fre-ac.png)
 
