@@ -1,5 +1,5 @@
 ### 1. Windows 11
-I started from scratch to create an AI processing environment on my labtop with an NVIDIA RTX... card. The first step was to update Windows 11 to the latest version.
+I started from scratch to create an AI processing environment on my labtop with an NVIDIA RTX3060 card. The first step was to update Windows 11 to the latest version.
 ### 2. Project Folder
 Training an AI TTS model with a large dataset requires a lot of storage space. I use an external disk (portable Samsung T7 disk) to store all data, software and tools related to the project. I created a specific folder `TTS-for-LOD` at the root of the Samsung disk.
 ### 3. Python 3.11
