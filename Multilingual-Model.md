@@ -1,17 +1,17 @@
 ### 1. Ancient Script Modifications
 My ancient python script to train a multilingual lb-fr-de-en-pt model is saved in my repository [Multilingual TTS](https://github.com/mbarnig/Multilingual-TTS/blob/main/scripts/train_vits_tts-mb.py).    
 The following changes have been done :  
-````
+```    
 output_path = "D:\\lb-de-fr-en-pt-12800-TTS-CORPUS\\output\\"
 mailabs_path = "D:\\lb-de-fr-en-pt-12800-TTS-CORPUS\\mailabs\\**"
 
 BaseDatasetConfig(name="mailabs", --->>>  BaseDatasetConfig(formatter="mailabs",   
 
 run_name="vits_multilingual-lod",
-```
+```      
 
 ### 2. Errors
-```
+```      
 Traceback (most recent call last):
   File "D:\NEWTTS\TTS\train_vits_tts-mb.py", line 189, in <module>
     train_samples, eval_samples = load_tts_samples(
