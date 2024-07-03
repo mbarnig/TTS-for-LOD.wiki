@@ -1,0 +1,2 @@
+### Ancient Script
+My ancient python script to train a multilingual lb-fr-de-en-pt model is savec vin my repository [Multilingual TTS](https://github.com/mbarnig/Multilingual-TTS/blob/main/scripts/train_vits_tts-mb.py).
