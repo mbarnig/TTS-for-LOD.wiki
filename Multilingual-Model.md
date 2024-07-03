@@ -10,7 +10,7 @@ BaseDatasetConfig(name="mailabs", --->>>  BaseDatasetConfig(formatter="mailabs",
 run_name="vits_multilingual-lod",
 ```      
 
-### 2. Errors
+### 2. Error unbalanced paranthesis
 ```      
 Traceback (most recent call last):
   File "D:\NEWTTS\TTS\train_vits_tts-mb.py", line 189, in <module>
