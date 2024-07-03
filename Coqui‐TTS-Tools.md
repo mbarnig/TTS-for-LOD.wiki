@@ -25,5 +25,5 @@ def luxembourgish(root_path, meta_file, **kwargs):  # pylint: disable=unused-arg
 ```
 
 ### 3. Installation of Coqui-TTS
-To install the Coqui-TTS tools, I cloned the forked repository into the folder `TTS-for-LOD` on my Samsung disk E with the command `git clone https://github.com/mbarnig/Coqui-TTS.git`.  
+To install the Coqui-TTS tools, I cloned the forked repository into the folder `TTS-for-LOD` on my Samsung disk D with the command `git clone https://github.com/mbarnig/Coqui-TTS.git`.  
  
