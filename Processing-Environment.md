@@ -6,7 +6,7 @@ Training an AI TTS model with a large dataset requires a lot of storage space. I
 The second step was to install [Python 3.11.0](https://www.python.org/downloads/release/python-3110/) released on October 24, 2022. I used the Windows installer (64 bit) with a file size of 24.0 MB. I tagged the "include pip" button before the start of the installation.
 ### 4. Virtual Environment
 The [venv module](https://docs.python.org/3/library/venv.html) supports creating lightweight “virtual environments”, each with their own independent set of Python packages installed in their [site](https://docs.python.org/3/library/site.html#module-site) directories. A virtual environment is created in the Windows Terminal (Powershell) with the command `python -m venv /path/to/new/virtual/environment`.     
-In my case the command is `python -m venv E:/TTS-for-LOD`.
+In my case the command is `python -m venv D:/TTS-for-LOD`.
 ### 5. NVIDIA CUDA Toolkit 11.8
 To configure the NVIDIA graphic card, we must install the [CUDA Toolkit 11.8](https://developer.nvidia.com/cuda-11-8-0-download-archive).    
  _My following instructions are based on this [stackoverflow contribution](https://stackoverflow.com/questions/66726331/how-can-i-run-mozilla-tts-coqui-tts-training-with-cuda-on-a-windows-system)._
