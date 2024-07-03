@@ -24,6 +24,12 @@ I retrained the male model with a clean dataset. Here is the result for the chec
 
 https://github.com/mbarnig/TTS-for-LOD/assets/1360633/5befad80-1194-4bd6-9bf7-e810f312124d
 
+https://github.com/mbarnig/TTS-for-LOD/assets/1360633/5906920c-a190-4a61-8d0e-0afabd2ff5c9
+
+https://github.com/mbarnig/TTS-for-LOD/assets/1360633/8f8e4524-8de2-4f45-a010-bf8caa17bd13
+
+https://github.com/mbarnig/TTS-for-LOD/assets/1360633/0d3bd812-b4ff-4226-acd8-f1bbd73a128e
+
 ### 3. Female Speech Examples 
 You can listen hereafter to the speech examples of audio files generated with the the female TTS-LOD-model :   
 
