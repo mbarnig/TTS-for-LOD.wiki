@@ -13,25 +13,25 @@ To configure the NVIDIA graphic card, we must install the [CUDA Toolkit 11.8](ht
 
 ![cuda-toolkit](https://github.com/mbarnig/TTS-for-LOD/blob/main/pictures/cuda-toolkit.png)    
 
-I selected the options `windows, x86_64, 11, exe (local)` to download the base installer `cuda_11.8.0_522.06_windows.exe` and run the installation by following the instructions displayed on the on-screen prompts. I copied the content of the toolkit `NVIDIA GPU Computing Toolkit\CUDA\v11.8` to the root of the Samsung disk E. 
+I selected the options `windows, x86_64, 11, exe (local)` to download the base installer `cuda_11.8.0_522.06_windows.exe` and run the installation by following the instructions displayed on the on-screen prompts. I copied the content of the toolkit `NVIDIA GPU Computing Toolkit\CUDA\v11.8` to the root of the Samsung disk D. 
 ### 6. NVIDIA CUDNN v9.2.0
 The NVIDIA [CUDA® Deep Neural Network library](https://developer.nvidia.com/cudnn-downloads) (cuDNN) is a GPU-accelerated library of primitives for [deep neural networks](https://developer.nvidia.com/deep-learning). cuDNN provides highly tuned implementations for standard routines such as forward and backward convolution, attention, matmul, pooling, and normalization. 
 
 ![cuDNN](https://github.com/mbarnig/TTS-for-LOD/blob/main/pictures/cudnn.png)
 
-I selected the options `windows, x86_64, Tarball, 11` to download the zipped archive at `https://developer.download.nvidia.com/compute/cudnn/redist/cudnn/windows-x86_64/cudnn-windows-x86_64-9.2.0.82_cuda11-archive.zip`. The three extracted folders `bin, include and lib/x64` are copied inside the folder `E:\NVIDIA GPU Computing Toolkit\CUDA\v11.8`.
+I selected the options `windows, x86_64, Tarball, 11` to download the zipped archive at `https://developer.download.nvidia.com/compute/cudnn/redist/cudnn/windows-x86_64/cudnn-windows-x86_64-9.2.0.82_cuda11-archive.zip`. The three extracted folders `bin, include and lib/x64` are copied inside the folder `D:\NVIDIA GPU Computing Toolkit\CUDA\v11.8`.
 ### 7. System Variables 
 We must define two new system variables : CUDA_PATH and CUDNN. The values are as follows :     
 ```
-CUDA_PATH : E:\NVIDIA GPU Computing Toolkit\CUDA\v11.8
-CUDNN : E:\NVIDIA GPU Computing Toolkit\CUDA\v11.8
-CUDNN : E:\NVIDIA GPU Computing Toolkit\CUDA\v11.8\bin
-CUDNN : E:\NVIDIA GPU Computing Toolkit\CUDA\v11.8\include
-CUDNN : E:\NVIDIA GPU Computing Toolkit\CUDA\v11.8\lib\x64
+CUDA_PATH : D:\NVIDIA GPU Computing Toolkit\CUDA\v11.8
+CUDNN : D:\NVIDIA GPU Computing Toolkit\CUDA\v11.8
+CUDNN : D:\NVIDIA GPU Computing Toolkit\CUDA\v11.8\bin
+CUDNN : D:\NVIDIA GPU Computing Toolkit\CUDA\v11.8\include
+CUDNN : D:\NVIDIA GPU Computing Toolkit\CUDA\v11.8\lib\x64
 ```
 ![environment-variables](https://github.com/mbarnig/TTS-for-LOD/blob/main/pictures/environment-variables.png)
 ### 8. Git
-To install the Coqui-TTS Tools we need [Git for Windows](https://git-scm.com/download/win). I installed the portable 64 bit Git version on the Samsung disk E.
+To install the Coqui-TTS Tools we need [Git for Windows](https://git-scm.com/download/win). I installed the portable 64 bit Git version on the Samsung disk D.
 ### 9. Visual Studio
 Depending on the computer configuration, the installation of the [Microsoft Visual Studio](https://visualstudio.microsoft.com/fr/downloads/) (Microsoft Visual C++ 14.0) is required before installing the CUDA tools or before installing the Coqui-TTS tools.
 
