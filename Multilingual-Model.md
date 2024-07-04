@@ -190,6 +190,9 @@ def load(self, filething, **kwargs):
         else:
             self.tags.filename = self.filename
 ```
+### 4. Error  channels
+`RuntimeError: Given groups=1, weight of size [196, 196, 1], expected input[1, 192, 343] to have 196 channels, but got 192 channels instead` 
+
 
 
 
