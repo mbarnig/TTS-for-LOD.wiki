@@ -146,4 +146,51 @@ def get_audio_size(audiopath):
     print("***************** audio_info ***************" + str(audio_info) + " : " + str(audio_info.length) + " : " + str(audio_info.sample_rate))
     return int(audio_info.length * audio_info.sample_rate)
 ```
+As a first workaround I disabled the error check in the functions `mutagen\_util.py` and `mutagen\wave.py` : 
+
+mutagen\_util.py :      
+```python
+def read_full(fileobj, size: int) -> None:
+    """Like fileobj.read but raises IOError if not all requested data is
+    returned.
+
+    If you want to distinguish IOError and the EOS case, better handle
+    the error yourself instead of using this.
+
+    Args:
+        fileobj (fileobj)
+        size (int): amount of bytes to read
+    Raises:
+        IOError: In case read fails or not enough data is read
+    """
+
+    if size < 0:
+        raise ValueError("size must not be negative")
+
+    data = fileobj.read(size)
+    # if len(data) != size:
+        # raise IOError
+    return data
+```
+mutagen\wave.py           
+```
+def load(self, filething, **kwargs):
+        """Load stream and tag information from a file."""
+
+        fileobj = filething.fileobj
+        self.info = WaveStreamInfo(fileobj)
+        fileobj.seek(0, 0)
+
+        try:
+            self.tags = _WaveID3(fileobj, **kwargs)
+        except ID3NoHeaderError:
+            self.tags = None
+        # except ID3Error as e:
+            # raise error(e)
+        else:
+            self.tags.filename = self.filename
+```
+
+
+
 
