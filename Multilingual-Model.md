@@ -35,4 +35,8 @@ Traceback (most recent call last):
     raise source.error("unbalanced parenthesis")
 re.error: unbalanced parenthesis at position 20
 ```
+Reason : regex error  in Windows :   
+`speaker_regex = re.compile(f"by_book{os.sep}(male|female){os.sep}(?P<speaker_name>[^{os.sep}]+){os.sep}")`  
+------------>>>>>>>>>>>>
+`speaker_regex = re.compile(r"by_book\\(male|female)\\(?P<speaker_name>[^\\]+)\\")`    
 
