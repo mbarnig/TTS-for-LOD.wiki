@@ -133,3 +133,17 @@ Traceback (most recent call last):
     raise error(e)
 mutagen.wave.error
 ```    
+The error doesn't happen when I use only the english files.   
+The following function works as expected :     
+```python
+def get_audio_size(audiopath):
+    extension = audiopath.rpartition(".")[-1].lower()
+    print("****************** extension *******************" + str(extension))
+    if extension not in {"mp3", "wav", "flac"}:
+        raise RuntimeError(f"The audio format {extension} is not supported, please convert the audio files to mp3, flac, or wav format!")
+
+    audio_info = mutagen.File(audiopath).info
+    print("***************** audio_info ***************" + str(audio_info) + " : " + str(audio_info.length) + " : " + str(audio_info.sample_rate))
+    return int(audio_info.length * audio_info.sample_rate)
+```
+
