@@ -173,7 +173,7 @@ def read_full(fileobj, size: int) -> None:
     return data
 ```
 mutagen\wave.py           
-```
+```python
 def load(self, filething, **kwargs):
         """Load stream and tag information from a file."""
 
