@@ -148,7 +148,7 @@ def get_audio_size(audiopath):
 ```
 As a first workaround I disabled the error check in the functions `mutagen\_util.py` and `mutagen\wave.py` : 
 
-mutagen\_util.py :      
+mutagen\\_util.py :      
 ```python
 def read_full(fileobj, size: int) -> None:
     """Like fileobj.read but raises IOError if not all requested data is
