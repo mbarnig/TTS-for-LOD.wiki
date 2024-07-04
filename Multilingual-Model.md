@@ -40,3 +40,96 @@ Reason : regex error  in Windows :
 ------------>>>>>>>>>>>>             
 `speaker_regex = re.compile(r"by_book\\(male|female)\\(?P<speaker_name>[^\\]+)\\")`    
 
+### 3. Error mutagen.wave.error
+```    
+ ! Run is kept in D:\lb-de-fr-en-pt-12800-TTS-CORPUS\output\vits_multilingual-lod-July-04-2024_11+27AM-dbf1a08a
+Traceback (most recent call last):
+  File "C:\Users\Marco BARNIG\AppData\Local\Programs\Python\Python311\Lib\site-packages\mutagen\_util.py", line 185, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Marco BARNIG\AppData\Local\Programs\Python\Python311\Lib\site-packages\mutagen\_util.py", line 156, in wrapper
+    return func(self, h, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Marco BARNIG\AppData\Local\Programs\Python\Python311\Lib\site-packages\mutagen\id3\_file.py", line 169, in load
+    data = read_full(fileobj, self.size - 10)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Marco BARNIG\AppData\Local\Programs\Python\Python311\Lib\site-packages\mutagen\_util.py", line 657, in read_full
+    raise IOError
+OSError
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Marco BARNIG\AppData\Local\Programs\Python\Python311\Lib\site-packages\mutagen\wave.py", line 200, in load
+    self.tags = _WaveID3(fileobj, **kwargs)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Marco BARNIG\AppData\Local\Programs\Python\Python311\Lib\site-packages\mutagen\id3\_file.py", line 76, in __init__
+    super(ID3, self).__init__(*args, **kwargs)
+  File "C:\Users\Marco BARNIG\AppData\Local\Programs\Python\Python311\Lib\site-packages\mutagen\id3\_tags.py", line 175, in __init__
+    super(ID3Tags, self).__init__(*args, **kwargs)
+  File "C:\Users\Marco BARNIG\AppData\Local\Programs\Python\Python311\Lib\site-packages\mutagen\_util.py", line 534, in __init__
+    super(DictProxy, self).__init__(*args, **kwargs)
+  File "C:\Users\Marco BARNIG\AppData\Local\Programs\Python\Python311\Lib\site-packages\mutagen\_tags.py", line 110, in __init__
+    self.load(*args, **kwargs)
+  File "C:\Users\Marco BARNIG\AppData\Local\Programs\Python\Python311\Lib\site-packages\mutagen\_util.py", line 189, in wrapper
+    reraise(exc_dest, err, sys.exc_info()[2])
+  File "C:\Users\Marco BARNIG\AppData\Local\Programs\Python\Python311\Lib\site-packages\mutagen\_util.py", line 43, in reraise
+    raise tp(value).with_traceback(tb)
+  File "C:\Users\Marco BARNIG\AppData\Local\Programs\Python\Python311\Lib\site-packages\mutagen\_util.py", line 185, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Marco BARNIG\AppData\Local\Programs\Python\Python311\Lib\site-packages\mutagen\_util.py", line 156, in wrapper
+    return func(self, h, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Marco BARNIG\AppData\Local\Programs\Python\Python311\Lib\site-packages\mutagen\id3\_file.py", line 169, in load
+    data = read_full(fileobj, self.size - 10)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Marco BARNIG\AppData\Local\Programs\Python\Python311\Lib\site-packages\mutagen\_util.py", line 657, in read_full
+    raise IOError
+mutagen.id3._util.error
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Marco BARNIG\AppData\Local\Programs\Python\Python311\Lib\site-packages\trainer\trainer.py", line 1833, in fit
+    self._fit()
+  File "C:\Users\Marco BARNIG\AppData\Local\Programs\Python\Python311\Lib\site-packages\trainer\trainer.py", line 1785, in _fit
+    self.train_epoch()
+  File "C:\Users\Marco BARNIG\AppData\Local\Programs\Python\Python311\Lib\site-packages\trainer\trainer.py", line 1483, in train_epoch
+    self.train_loader = self.get_train_dataloader(
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Marco BARNIG\AppData\Local\Programs\Python\Python311\Lib\site-packages\trainer\trainer.py", line 949, in get_train_dataloader
+    return self._get_loader(
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\Marco BARNIG\AppData\Local\Programs\Python\Python311\Lib\site-packages\trainer\trainer.py", line 909, in _get_loader
+    loader = model.get_data_loader(
+             ^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\NEWTTS\TTS\TTS\tts\models\vits.py", line 1631, in get_data_loader
+    dataset.preprocess_samples()
+  File "D:\NEWTTS\TTS\TTS\tts\datasets\dataset.py", line 359, in preprocess_samples
+    samples = self._compute_lengths(self.samples)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\NEWTTS\TTS\TTS\tts\datasets\dataset.py", line 311, in _compute_lengths
+    audio_length = get_audio_size(item["audio_file"])
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\NEWTTS\TTS\TTS\tts\datasets\dataset.py", line 53, in get_audio_size
+    audio_info = mutagen.File(audiopath).info
+                 ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Marco BARNIG\AppData\Local\Programs\Python\Python311\Lib\site-packages\mutagen\_util.py", line 164, in wrapper_func
+    return func(h, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Marco BARNIG\AppData\Local\Programs\Python\Python311\Lib\site-packages\mutagen\_file.py", line 302, in File
+    return Kind(fileobj, filename=filething.filename)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Marco BARNIG\AppData\Local\Programs\Python\Python311\Lib\site-packages\mutagen\_file.py", line 48, in __init__
+    self.load(*args, **kwargs)
+  File "C:\Users\Marco BARNIG\AppData\Local\Programs\Python\Python311\Lib\site-packages\mutagen\_util.py", line 185, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Marco BARNIG\AppData\Local\Programs\Python\Python311\Lib\site-packages\mutagen\_util.py", line 156, in wrapper
+    return func(self, h, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Marco BARNIG\AppData\Local\Programs\Python\Python311\Lib\site-packages\mutagen\wave.py", line 204, in load
+    raise error(e)
+mutagen.wave.error
+```    
