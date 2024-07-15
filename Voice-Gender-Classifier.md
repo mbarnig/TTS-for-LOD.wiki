@@ -57,3 +57,55 @@ The only reliable method to detect the gender in audio-files are AI-models. An e
 Here is the related [Github repository](https://github.com/JaesungHuh/voice-gender-classifier?tab=readme-ov-file) of this tool. 
 
 I used the tool with the following Python script :  
+```python
+import os
+import torch
+
+from model import ECAPA_gender
+
+# You could directly download the model from the huggingface model hub
+model = ECAPA_gender.from_pretrained("JaesungHuh/ecapa-gender")
+model.eval()
+
+# If you are using gpu .... 
+device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+model.to(device)
+
+female_file_number = 0
+current_file_number = 0
+
+# Load the audio file and use predict function to directly get the output
+def male_or_female(example_file):
+  global female_file_number, current_file_number
+  with torch.no_grad():
+    output = model.predict(example_file, device=device)
+    # print("Gender : ", output
+    current_file_number += 1
+    print(current_file_number)
+    if output == "female":
+      female_file_number += 1
+      print("current_file_number : " + str(current_file_number) + "  female file number : " + str(female_file_number) + "   filename :" + example_file)
+     
+def iterate_folder_and_process(folder_path):
+    # Check if the provided path is a valid directory
+    if not os.path.isdir(folder_path):
+        print(f"The provided path '{folder_path}' is not a valid directory.")
+        return
+
+    # file_number += 0
+    # Iterate through all files in the folder
+    for root, dirs, files in os.walk(folder_path):
+        for file in files:
+            # Get the full path of the file
+            file_path = os.path.join(root, file)
+            # Call the processing function with the file path
+            male_or_female(file_path)
+
+# Specify the folder path you want to iterate through
+# folder_path = "D:/TTS-Max-Kuborn/wavs/wavs-500/"
+folder_path = "D:/Python/voice-gender-classifier/clean-lod-male-32000-dataset/wavs"
+
+# Call the function to iterate through the folder and process files
+iterate_folder_and_process(folder_path)      
+```
+
