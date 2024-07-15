@@ -50,8 +50,10 @@ if __name__ == "__main__":
 There are several Python scripts available that split male and female audio-files based on pitch or other voice-features, but they don't work reliable. 
 
 ### AI based classification
-The only reliable method to detect the gender in audio-files are AI-models. 
+The only reliable method to detect the gender in audio-files are AI-models. An excellent tool has been developped by Jaesung Huh.
 
 ![voice-gender-classifier](https://github.com/mbarnig/TTS-for-LOD/blob/main/pictures/voice-gender-classifier-female.png)
 
-Here is the related [Github repository](https://webmail.pt.lu/webmail/redirect?u=https%3A%2F%2Fgithub.com%2FJaesungHuh%2Fvoice-gender-classifier%3Ftab%3Dreadme-ov-file) of this tool. 
+Here is the related [Github repository](https://github.com/JaesungHuh/voice-gender-classifier?tab=readme-ov-file) of this tool. 
+
+I used the tool with the following Python script :  
