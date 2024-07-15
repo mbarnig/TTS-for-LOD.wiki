@@ -111,16 +111,16 @@ iterate_folder_and_process(folder_path)
 The result is a list printed in the following format :   
 ```
 PS D:\Python\voice-gender-classifier> python check-gender.py
-current_file_number : 6  female file number : 1   filename :D:/TTS-Max-Kuborn/240301_LOD_Beispiller_Audio/out/Mwav2/000d72418e2cd06998d1fa8b34c4b47a.wav
-current_file_number : 16  female file number : 2   filename :D:/TTS-Max-Kuborn/240301_LOD_Beispiller_Audio/out/Mwav2/001a7ea6a2b7b0f659e7da617404eacf.wav
-current_file_number : 24  female file number : 3   filename :D:/TTS-Max-Kuborn/240301_LOD_Beispiller_Audio/out/Mwav2/00292b0f5f7b580c2361c6d80ec8c336.wav
-current_file_number : 53  female file number : 4   filename :D:/TTS-Max-Kuborn/240301_LOD_Beispiller_Audio/out/Mwav2/005cee6e973588fc74a831f75a2de365.wav
-current_file_number : 60  female file number : 5   filename :D:/TTS-Max-Kuborn/240301_LOD_Beispiller_Audio/out/Mwav2/0063be189a86a053834dcdde75be907a.wav
-current_file_number : 71  female file number : 6   filename :D:/TTS-Max-Kuborn/240301_LOD_Beispiller_Audio/out/Mwav2/0072e31e9cdc4764aa1fcb09b5331789.wav
-current_file_number : 97  female file number : 7   filename :D:/TTS-Max-Kuborn/240301_LOD_Beispiller_Audio/out/Mwav2/00a2b9dbaa4fd733a6639f5595c29a8a.wav
-current_file_number : 110  female file number : 8   filename :D:/TTS-Max-Kuborn/240301_LOD_Beispiller_Audio/out/Mwav2/00b2855e06c2bf126010179d5c4b11d2.wav
-current_file_number : 116  female file number : 9   filename :D:/TTS-Max-Kuborn/240301_LOD_Beispiller_Audio/out/Mwav2/00b537c0cb0989c3eb839652f0cada21.wav
-current_file_number : 135  female file number : 10   filename :D:/TTS-Max-Kuborn/240301_LOD_Beispiller_Audio/out/Mwav2/00ca08a1e1c0f4295c8c24bf962dadfb.wav
-......................
+current_file_number : 6  female file number : 1   filename : 000d72418e2cd06998d1fa8b34c4b47a.wav
+current_file_number : 16  female file number : 2   filename : 001a7ea6a2b7b0f659e7da617404eacf.wav
+current_file_number : 24  female file number : 3   filename : 00292b0f5f7b580c2361c6d80ec8c336.wav
+current_file_number : 53  female file number : 4   filename : 005cee6e973588fc74a831f75a2de365.wav
+current_file_number : 60  female file number : 5   filename : 0063be189a86a053834dcdde75be907a.wav
+current_file_number : 71  female file number : 6   filename : 0072e31e9cdc4764aa1fcb09b5331789.wav
+current_file_number : 97  female file number : 7   filename : 00a2b9dbaa4fd733a6639f5595c29a8a.wav
+current_file_number : 110  female file number : 8   filename : 00b2855e06c2bf126010179d5c4b11d2.wav
+current_file_number : 116  female file number : 9   filename : 00b537c0cb0989c3eb839652f0cada21.wav
+current_file_number : 135  female file number : 10   filename :00ca08a1e1c0f4295c8c24bf962dadfb.wav
+...................................................................................................
 ```
 
