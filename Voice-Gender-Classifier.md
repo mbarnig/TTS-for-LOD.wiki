@@ -3,7 +3,7 @@ A simple solution to split an audio dataset into male and female voices is to li
 
 `pip install pygame`    
 
-##### Python Function
+#### Python Function
 ```python
 import os
 import pygame
@@ -43,7 +43,7 @@ if __name__ == "__main__":
     folder_path = input("Enter the path to the folder containing audio files: ")
     play_audio_files_in_folder(folder_path)
 ```
-##### Execution
+#### Execution
 `python play_audio_files.py`   
 
 ### Automatic classification
