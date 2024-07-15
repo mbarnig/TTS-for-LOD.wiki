@@ -47,7 +47,35 @@ if __name__ == "__main__":
 `python play_audio_files.py`   
 
 ### Automatic classification
-There are several Python scripts available that split male and female audio-files based on pitch or other voice-features, or on [diarisation](https://en.wikipedia.org/wiki/Speaker_diarisation), but they don't work reliable. 
+There are several Python scripts available that split male and female audio-files based on pitch or other voice-features, or on [diarisation](https://en.wikipedia.org/wiki/Speaker_diarisation), but they don't work reliable. Here is an example script :   
+```python
+import os
+import numpy as np
+import librosa
+
+def estimate_pitch(file_path):
+    y, sr = librosa.load(file_path)
+    pitches, magnitudes = librosa.core.piptrack(y=y, sr=sr)
+    pitches = pitches[magnitudes > np.median(magnitudes)]
+    pitches = pitches[pitches > 0]  # Filter out zero values
+    return np.mean(pitches)
+
+def detect_female_voices(folder_path):
+    female_files = []
+    pitch_threshold = 200  # A threshold for distinguishing between male and female voices
+    for file_name in os.listdir(folder_path):
+        if file_name.endswith(".wav"):
+            file_path = os.path.join(folder_path, file_name)
+            pitch = estimate_pitch(file_path)
+            if pitch > pitch_threshold:
+                female_files.append(file_name)
+    return female_files
+
+if __name__ == "__main__":
+    folder_path = "wavs"
+    female_files = detect_female_voices(folder_path)
+    print("Files with female voices:", female_files)
+```
 
 ### AI based classification
 The only reliable method to detect the gender in audio-files are AI-models. An excellent tool has been developped by Jaesung Huh.
