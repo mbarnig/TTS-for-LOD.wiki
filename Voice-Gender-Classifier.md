@@ -47,7 +47,7 @@ if __name__ == "__main__":
 `python play_audio_files.py`   
 
 ### Automatic classification
-There are several Python scripts available that split male and female audio-files based on pitch or other voice-features, but they don't work reliable. 
+There are several Python scripts available that split male and female audio-files based on pitch or other voice-features, or on [diarisation](https://en.wikipedia.org/wiki/Speaker_diarisation), but they don't work reliable. 
 
 ### AI based classification
 The only reliable method to detect the gender in audio-files are AI-models. An excellent tool has been developped by Jaesung Huh.
