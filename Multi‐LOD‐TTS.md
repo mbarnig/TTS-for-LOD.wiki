@@ -32,3 +32,23 @@ https://github.com/user-attachments/assets/a4a4a457-5a60-4dbf-b0b3-ac3ea9b8e6bc
 https://github.com/user-attachments/assets/d3daaef7-43e4-4945-a9c4-d3edeb594568
 
 #### Female Voice
+##### Luxembourgish
+
+https://github.com/user-attachments/assets/9a2d0fdb-aaaa-42da-a6aa-ae7b78674226
+
+##### German
+
+https://github.com/user-attachments/assets/87426779-47a7-41a5-8233-0037ba112823
+
+##### French
+
+https://github.com/user-attachments/assets/7d35fbef-59da-4f84-85f3-824e518b5915
+
+##### English
+
+https://github.com/user-attachments/assets/1d0a6562-ed00-49fd-b9a3-134b7bc1bf02
+
+##### Portuguese
+
+https://github.com/user-attachments/assets/3ce0414e-3621-469b-8186-d5580b0e1344
+
