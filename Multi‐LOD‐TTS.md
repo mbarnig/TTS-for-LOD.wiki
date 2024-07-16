@@ -11,6 +11,24 @@ en_text = "The North Wind and the Sun were disputing which was the stronger, whe
 pt_text = "O vento norte e o Sol discutiam quem era o mais forte, quando surgiu um viajante envolvido numa capa."
 ```
 #### Male Voice
+##### Luxembourgish
 
+https://github.com/user-attachments/assets/092d5479-4669-47c9-af30-0141d458df76
+
+##### German
+
+https://github.com/user-attachments/assets/935186ed-8217-4fd9-9f93-fd8d82444f6e
+
+##### French
+
+https://github.com/user-attachments/assets/3323ab40-b14a-4701-8e4e-347fb9ce22db
+
+##### English
+
+https://github.com/user-attachments/assets/a4a4a457-5a60-4dbf-b0b3-ac3ea9b8e6bc
+
+##### Portuguese
+
+https://github.com/user-attachments/assets/d3daaef7-43e4-4945-a9c4-d3edeb594568
 
 #### Female Voice
