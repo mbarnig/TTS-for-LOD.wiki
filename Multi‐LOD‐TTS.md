@@ -10,6 +10,7 @@ fr_text = "La bise et le soleil se disputaient, chacun assurant qu'il était le 
 en_text = "The North Wind and the Sun were disputing which was the stronger, when a traveler came along wrapped in a warm cloak."
 pt_text = "O vento norte e o Sol discutiam quem era o mais forte, quando surgiu um viajante envolvido numa capa."
 ```
+#### Male Voice
 
 
-
+#### Female Voice
