@@ -3,4 +3,13 @@ I created a new multi-lingual / multi-voice model with the dataset hosted at Hug
 locally on my laptop, but generates currently an error when deployed to HuggingFace.
 ### Speech samples 
 I added speech samples of the male and female LOD TTS voices for the following multilingual (lb, de, fr, en, pt) text samples:   
+```
+lb_text = "An der Zäit hunn sech den Nordwand an d'Sonn gestridden, wie vun hinnen zwee wuel méi staark wier, wéi e Wanderer, deen an ee waarme Mantel agepak war, iwwert de Wee koum."
+de_text = "Einst stritten sich Nordwind und Sonne, wer von ihnen beiden wohl der Stärkere wäre, als ein Wanderer, der in einen warmen Mantel gehüllt war, des Weges daherkam."
+fr_text = "La bise et le soleil se disputaient, chacun assurant qu'il était le plus fort, quand ils ont vu un voyageur qui s'avançait, enveloppé dans son manteau."
+en_text = "The North Wind and the Sun were disputing which was the stronger, when a traveler came along wrapped in a warm cloak."
+pt_text = "O vento norte e o Sol discutiam quem era o mais forte, quando surgiu um viajante envolvido numa capa."
+```
+
+
 
