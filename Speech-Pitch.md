@@ -3,5 +3,5 @@ Pitch, in speech, is the relative highness or lowness of a tone as perceived by 
 In general, the fundamental frequency of the complex speech tone – also known as the pitch or f0 – lies in the range of 100-120 Hz for men, but variations outside this range can occur. The f0 for women is found approximately one octave higher. For children, f0 is around 300 Hz.    
 Pitch is a major auditory attribute of musical tones and speech, along with duration, loudness, and timbre.
 ### Measuring pitch
-There are several tools available to evaluate the pitch of sound and speech samples. The most performant are [Praat]¢https://www.fon.hum.uva.nl/praat/), [Audacity](https://www.audacityteam.org/) and [WavePad-Sound-Editor](https://www.nch.com.au/wavepad/index.html).
+There are several tools available to evaluate the pitch of sound and speech samples. The most performant are [Praat](https://www.fon.hum.uva.nl/praat/), [Audacity](https://www.audacityteam.org/) and [WavePad-Sound-Editor](https://www.nch.com.au/wavepad/index.html).
 
