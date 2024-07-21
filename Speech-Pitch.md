@@ -58,10 +58,10 @@ https://github.com/user-attachments/assets/05f5bf70-0285-4343-b946-9ed66f1dee33
 To set the mean pitch of both voices to the same level, I increased the pitch of the male voice with 8 semitones and decreased the pitch of the female voice with 8 semitones. Here are the Pratt figures and related speech samples :    
 
 #### Female voice
-![pitch-8](https://github.com/mbarnig/TTS-for-LOD/blob/main/pictures/pitch-8.png)
 
 https://github.com/user-attachments/assets/f3c6e744-6d37-400f-9e0b-c6bb4dbf67d1
 
+![pitch-8](https://github.com/mbarnig/TTS-for-LOD/blob/main/pictures/pitch-8.png)
 #### Male voice
 ![pitch-9](https://github.com/mbarnig/TTS-for-LOD/blob/main/pictures/pitch-9.png)
 
