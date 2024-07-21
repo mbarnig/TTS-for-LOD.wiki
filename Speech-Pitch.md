@@ -23,6 +23,6 @@ Here are the pitch values of the male speaker :
 ![pitch-4](https://github.com/mbarnig/TTS-for-LOD/blob/main/pictures/pitch-4.png)
 
 Here are the pitch values of the female speaker :   
-* mean :     
+* mean : 238,9 Hz 
 * max :      
 * min :
