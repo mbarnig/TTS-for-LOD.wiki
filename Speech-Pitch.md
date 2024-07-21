@@ -63,6 +63,6 @@ To set the mean pitch of both voices to the same level, I increased the pitch of
 https://github.com/user-attachments/assets/f3c6e744-6d37-400f-9e0b-c6bb4dbf67d1
 
 #### Male voice
-![pitch-9](https://github.com/mbarnig/TTS-for-LOD/blob/main/pictures/pitch-0.png)
+![pitch-9](https://github.com/mbarnig/TTS-for-LOD/blob/main/pictures/pitch-9.png)
 
 https://github.com/user-attachments/assets/5712c25b-cdb2-4d07-8c74-1ddb2c284a81
