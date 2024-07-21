@@ -5,3 +5,4 @@ Pitch is a major auditory attribute of musical tones and speech, along with dura
 ### Measuring pitch
 There are several tools available to evaluate the pitch of sound and speech samples. The most performant are [Praat](https://www.fon.hum.uva.nl/praat/), [Audacity](https://www.audacityteam.org/) and [WavePad-Sound-Editor](https://www.nch.com.au/wavepad/index.html).
 
+![pitch-1](https://github.com/mbarnig/TTS-for-LOD/blob/main/pictures/pitch-1.png)
