@@ -44,7 +44,7 @@ https://github.com/user-attachments/assets/fbfc9916-808c-45f7-afbb-5eef55c24931
 
 https://github.com/user-attachments/assets/5d88f5e5-5ce2-43c5-95a8-8a975b3651bc
 
-![pitch-4](https://github.com/mbarnig/TTS-for-LOD/blob/main/pictures/pitch-4.png)
+![pitch-6](https://github.com/mbarnig/TTS-for-LOD/blob/main/pictures/pitch-6.png)
 
 #### Male voice
 
@@ -52,6 +52,6 @@ https://github.com/user-attachments/assets/4b121a9c-66c5-46c6-9b31-d5846e97e0ec
 
 https://github.com/user-attachments/assets/05f5bf70-0285-4343-b946-9ed66f1dee33
 
-![pitch-4](https://github.com/mbarnig/TTS-for-LOD/blob/main/pictures/pitch-4.png)
+![pitch-7](https://github.com/mbarnig/TTS-for-LOD/blob/main/pictures/pitch-7.png)
 
 
