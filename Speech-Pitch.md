@@ -12,7 +12,7 @@ There are several tools available to evaluate the pitch of sound and speech samp
 ![pitch-2](https://github.com/mbarnig/TTS-for-LOD/blob/main/pictures/pitch-2.png)
 
 Here are the pitch values of the female speaker :   
-* mean : 283,9 Hz   
+* mean : 284 Hz   
 * max :  340 Hz    
 * min :  174 Hz  
 
@@ -23,6 +23,6 @@ Here are the pitch values of the female speaker :
 ![pitch-4](https://github.com/mbarnig/TTS-for-LOD/blob/main/pictures/pitch-4.png)
 
 Here are the pitch values of the male speaker :   
-* mean :  94,61 Hz 
+* mean :  95 Hz 
 * max :  265 Hz
 * min :   63 Hz
