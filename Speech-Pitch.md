@@ -11,8 +11,18 @@ There are several tools available to evaluate the pitch of sound and speech samp
 
 ![pitch-2](https://github.com/mbarnig/TTS-for-LOD/blob/main/pictures/pitch-2.png)
 
+Here are the pitch values of the male speaker :   
+* mean :     
+* max :      
+* min :     
+
 ### Pitches of the female LOD speaker
 
 ![pitch-3](https://github.com/mbarnig/TTS-for-LOD/blob/main/pictures/pitch-3.png)
 
 ![pitch-4](https://github.com/mbarnig/TTS-for-LOD/blob/main/pictures/pitch-4.png)
+
+Here are the pitch values of the female speaker :   
+* mean :     
+* max :      
+* min :
